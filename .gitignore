@@ -3,9 +3,7 @@
 __pycache__/
 *.py[cod]
 *.pyo
-*.pyd
-*.so
-.Python
+*.log
 
 # Virtual environments
 .venv/
@@ -13,7 +11,6 @@ venv/
 env/
 
 # Django
-*.log
 db.sqlite3
 media/
 staticfiles/
@@ -23,16 +20,21 @@ staticfiles/
 .env.*
 !.env.example
 
-# Node
+# Node.js
 node_modules/
 dist/
 .vite/
 
-# Build and test
-coverage/
+# Testing
 .pytest_cache/
 .coverage
 htmlcov/
+coverage/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
 
 # IDE
 .vscode/

@@ -1,9 +1,9 @@
 
 # Restaurant Management System
 
-A full-stack web-based Restaurant Management System built
-with Django REST Framework, React, Redux Toolkit,
-Tailwind CSS, and PostgreSQL.
+A full-stack Restaurant Management System designed to
+manage restaurant operations, food menus, customer orders,
+tables, billing, payments and sales reports.
 
 ## Technology Stack
 
@@ -20,12 +20,17 @@ Tailwind CSS, and PostgreSQL.
 - Axios
 - Tailwind CSS
 
+### Development Tools
+- Git
+- GitHub
+- Postman
+
 ## Project Structure
 
 - backend/ - Django REST API
-- frontend/ - React application
+- frontend/ - React frontend
 - docs/ - Project documentation
 
 ## Project Status
 
-Currently under development.
+Under active development.
