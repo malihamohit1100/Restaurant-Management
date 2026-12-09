@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #172F29;
+  --color-sage: #29453B;
+  --color-ivory: #F6F3EB;
+  --color-terracotta: #C87552;
+  --color-charcoal: #292D2B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #F6F3EB;
+  color: #292D2B;
+  font-family: Arial, Helvetica, sans-serif;
+}
