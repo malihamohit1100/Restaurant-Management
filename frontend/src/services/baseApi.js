@@ -337,7 +337,6 @@ export const {
   useRegisterMutation,
   useLoginMutation,
   useLogoutMutation,
-  useMeQuery,
 
   useGetCategoriesQuery,
   useCreateCategoryMutation,
