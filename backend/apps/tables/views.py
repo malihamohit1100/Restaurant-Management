@@ -9,21 +9,17 @@ from .serializers import RestaurantTableSerializer
 class RestaurantTableViewSet(viewsets.ModelViewSet):
     queryset = RestaurantTable.objects.all()
     serializer_class = RestaurantTableSerializer
+    permission_classes = [IsAdminOrStaff]
 
     filterset_fields = ["status", "capacity"]
     search_fields = ["table_number"]
     ordering_fields = ["table_number", "capacity"]
 
     def get_queryset(self):
-        queryset = RestaurantTable.objects.all()
+        return RestaurantTable.objects.all()
 
-        if self.request.user.role == "CUSTOMER":
-            return queryset.filter(status="AVAILABLE")
+    # def get_permissions(self):
+    #     if self.action in ["list", "retrieve"]:
+    #         return [IsAuthenticated()]
 
-        return queryset
-
-    def get_permissions(self):
-        if self.action in ["list", "retrieve"]:
-            return [IsAuthenticated()]
-
-        return [IsAdminOrStaff()]
+    #     return [IsAdminOrStaff()]
